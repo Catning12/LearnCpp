@@ -12,7 +12,11 @@ endif()
 project ("LearnCpp")
 
 # 将源代码添加到此项目的可执行文件。
+<<<<<<< HEAD
 add_executable (LearnCpp "src/LearnCpp.cpp" "src/LearnCpp.h" "src/Main.cpp")
+=======
+add_executable (LearnCpp "LearnCpp.cpp" "LearnCpp.h")
+>>>>>>> 6ce8f9a8b513b54eff6d8574b2182598d210fd6c
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET LearnCpp PROPERTY CXX_STANDARD 20)
